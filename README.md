@@ -1,7 +1,3 @@
-Here is a complete, production-ready `README.md` for your project, **GestureMind**. It captures the entire architecture, your customized emotional mappings, the advanced scale-invariant tracking math, and the underlying engineering value.
-
----
-
 # 🧠 GestureMind
 
 **GestureMind** is a real-time, AI-powered gesture recognition and cognitive companion system that leverages computer vision and generative large language models (LLMs) to enable touchless human-computer interaction. By continuously analyzing a laptop webcam stream, the system maps intricate hand configurations into precise emotional states, instantly generating contextually tailored, beautifully designed motivational or philosophical quotes delivered via a non-blocking desktop popup interface.
